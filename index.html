@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Intern Area - Job Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-blue-600">Intern Area</h1>
+    <div class="space-x-4">
+      <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+      <a href="#" class="text-gray-700 hover:text-blue-600">Jobs</a>
+      <a href="#" class="text-gray-700 hover:text-blue-600">Post a Job</a>
+      <a href="#" class="text-gray-700 hover:text-blue-600">Login</a>
+      <a href="#" class="text-white bg-blue-600 px-4 py-2 rounded hover:bg-blue-700">Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-blue-50">
+    <h2 class="text-4xl font-bold mb-4">Find the Best Internships & Jobs</h2>
+    <p class="text-gray-600 mb-6">Trusted by students and employers across India</p>
+    <input type="text" placeholder="Search for jobs..." class="w-1/2 p-3 rounded border border-gray-300 shadow-sm" />
+  </section>
+
+  <!-- Job Listings -->
+  <section class="py-10 px-4 md:px-20">
+    <h3 class="text-2xl font-semibold mb-6">Latest Jobs</h3>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Job Card -->
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <h4 class="text-xl font-bold">Frontend Intern</h4>
+        <p class="text-sm text-gray-600">Company: Webify Tech</p>
+        <p class="text-sm text-gray-600 mt-1">Location: Remote</p>
+        <p class="text-sm text-gray-600 mt-1">Stipend: ₹10,000/month</p>
+        <button class="mt-3 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Apply Now</button>
+      </div>
+
+      <!-- Repeat job cards as needed -->
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <h4 class="text-xl font-bold">Backend Developer</h4>
+        <p class="text-sm text-gray-600">Company: CodeCrafters</p>
+        <p class="text-sm text-gray-600 mt-1">Location: Bengaluru</p>
+        <p class="text-sm text-gray-600 mt-1">Stipend: ₹15,000/month</p>
+        <button class="mt-3 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Apply Now</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-10 py-6 text-center text-sm text-gray-500">
+    © 2025 Intern Area. All rights reserved.
+  </footer>
+
+</body>
+</html>
